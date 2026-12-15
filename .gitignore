@@ -1,0 +1,36 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+run-data
+mcmodsrepo
+
+# Third-party mod binaries (Mana and Artifice is All Rights Reserved - never commit)
+mod-source-code/
+libs/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Files from Forge MDK
+forge*changelog.txt

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.mnaoptimizations.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "WorldUtilsMixin",
+    "ThaumaturgicCompassMixin",
+    "RunicAnvilTileMixin",
+    "ITieredItemMixin",
+    "SpellCasterMixin"
+  ],
+  "client": [
+    "SpellPartListMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
